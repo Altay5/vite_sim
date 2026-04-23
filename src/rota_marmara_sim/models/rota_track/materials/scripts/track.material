@@ -1,0 +1,16 @@
+material RotaTrack/Image
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture Alan.png
+        filtering anistropic
+        max_anisotropy 16
+        scale 1 1
+      }
+    }
+  }
+}

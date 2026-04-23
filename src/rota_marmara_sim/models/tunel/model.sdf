@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="rota_tunel">
+    <static>true</static>
+    <link name="left_wall">
+      <pose>0 2.0 1.25 0 0 0</pose>
+      <collision name="col"><geometry><box><size>5.0 0.2 2.5</size></box></geometry></collision>
+      <visual name="vis">
+        <geometry><box><size>5.0 0.2 2.5</size></box></geometry>
+        <material><script><name>Gazebo/DarkGrey</name></script></material>
+      </visual>
+    </link>
+    <link name="right_wall">
+      <pose>0 -2.0 1.25 0 0 0</pose>
+      <collision name="col"><geometry><box><size>5.0 0.2 2.5</size></box></geometry></collision>
+      <visual name="vis">
+        <geometry><box><size>5.0 0.2 2.5</size></box></geometry>
+        <material><script><name>Gazebo/DarkGrey</name></script></material>
+      </visual>
+    </link>
+    <link name="roof">
+      <pose>0 0 2.6 0 0 0</pose>
+      <collision name="col"><geometry><box><size>5.0 4.2 0.2</size></box></geometry></collision>
+      <visual name="vis">
+        <geometry><box><size>5.0 4.2 0.2</size></box></geometry>
+        <material><script><name>Gazebo/DarkGrey</name></script></material>
+      </visual>
+    </link>
+  </model>
+</sdf>
